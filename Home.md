@@ -5,7 +5,7 @@
 * wysiwyg editor facility for editing pages
 * and some highly customized pages for contacts,events going on,research papers,etc.
 
- # frameworks to be used
+# frameworks to be used
 
 * CSS blaze (bootstrap feels little old and blaze is similar to bootstrap)
 * backend PHP (For better support for hosting and csau uses php better stick to that.we can easily migrate to other hosting providers or we can host that in in annauniv site itself).
